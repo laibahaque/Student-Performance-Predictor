@@ -12,6 +12,16 @@ function App() {
   return (
     <Router>
       <div className="app-shell">
+        <div className="background-art" aria-hidden="true">
+          <span className="art-shape shape1" />
+          <span className="art-shape shape2" />
+          <span className="art-shape shape3" />
+          <span className="art-shape shape4" />
+          <span className="art-dot dot1" />
+          <span className="art-dot dot2" />
+          <span className="art-dot dot3" />
+          <span className="art-dot dot4" />
+        </div>
         <Navbar />
         <main className="main-content">
           <Routes>

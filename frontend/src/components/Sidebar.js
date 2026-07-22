@@ -1,15 +1,20 @@
-import { NavLink } from "react-router-dom";
+// import { NavLink } from "react-router-dom";
 
-function Sidebar() {
-  return (
-    <aside className="sidebar-card">
-      <h3>Quick Navigation</h3>
-      <NavLink to="/">Overview</NavLink>
-      <NavLink to="/predict">Prediction Tool</NavLink>
-      <NavLink to="/dashboard">Analytics</NavLink>
-      <NavLink to="/about">Project Details</NavLink>
-    </aside>
-  );
-}
+// function Sidebar() {
+//   const Item = ({ to, children }) => (
+//     <NavLink to={to} className={({isActive})=> isActive? 'side-link active' : 'side-link'}>
+//       <span className="dot" />
+//       {children}
+//     </NavLink>
+//   );
 
-export default Sidebar;
+//   return (
+//     // <aside className="sidebar-card">
+//     //   <h3>Quick Navigation</h3>
+//     //   <Item to="/predict">Prediction Tool</Item>
+//     //   <Item to="/about">Project Details</Item>
+//     // </aside>
+//   );
+// }
+
+// export default Sidebar;
