@@ -9,7 +9,7 @@ MODEL_PATH = Path(__file__).resolve().parent / "models" / "student_model.pkl"
 def load_artifact():
     """Load the trained model artifact from disk."""
     if not MODEL_PATH.exists():
-        raise FileNotFoundError("Model file is missing. Please run train_model.py first.")
+        raise FileNotFoundError("Model artifact is missing. Restore backend/models/student_model.pkl before running predictions.")
     return joblib.load(MODEL_PATH)
 
 
