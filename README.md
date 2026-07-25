@@ -88,16 +88,12 @@ cd backend
 uvicorn main:app --reload
 ```
 
-The backend will run at http://127.0.0.1:8000.
-
 ### Run the frontend
 
 ```bash
 cd frontend
 npm start
 ```
-
-The frontend will run at http://localhost:3000.
 
 ## Example Prediction Request
 
